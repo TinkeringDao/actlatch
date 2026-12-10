@@ -56,4 +56,4 @@ Keep local overrides in gitignored `configs/local.toml` and runtime SQLite files
 ## License & Legal
 
 Licensed under the [MIT License](LICENSE); upstream SDKs, models, and voices retain their own terms.
-Independent, non-commercial open-source project not affiliated with Pollen Robotics or Hugging Face, Inc. (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](SECURITY.md)).
+Independent, non-commercial open-source project not affiliated with Pollen Robotics or Hugging Face, Inc. (see [`LEGAL.md`](LEGAL.md) and [`SECURITY.md`](https://github.com/TinkeringDao/.github/blob/main/SECURITY.md)).
